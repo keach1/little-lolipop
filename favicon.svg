@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none" role="img" aria-label="little-lolipop">
+  <!-- Framing 02: Tail Breakout Squircle (static favicon / app icon master) -->
+  <rect x="2" y="10" width="52" height="52" rx="14" fill="#131316" stroke="rgba(255,255,255,0.16)" stroke-width="1.5"/>
+  <g transform="translate(26.5,37.5) scale(0.95)">
+    <!-- C1 staggered dual-feather tail breaking out across upper-right corner -->
+    <g transform="translate(7,-6)">
+      <path d="M 2,3 Q 12,-3 21,-11.5" stroke="#09090B" stroke-width="6.7" stroke-linecap="round"/>
+      <path d="M 2,3 Q 12,-3 21,-11.5" stroke="#FAFAFA" stroke-width="4.9" stroke-linecap="round"/>
+      <path d="M 2.5,2.7 Q 12,-3 20.1,-10.7" stroke="#09090B" stroke-width="2.6" stroke-linecap="round"/>
+      <path d="M 0,0 Q 10,-10 21,-22" stroke="#09090B" stroke-width="7.2" stroke-linecap="round"/>
+      <path d="M 0,0 Q 10,-10 21,-22" stroke="#FAFAFA" stroke-width="5.3" stroke-linecap="round"/>
+      <path d="M 1.2,-1.2 Q 10,-10 19.9,-20.8" stroke="#09090B" stroke-width="2.4" stroke-linecap="round"/>
+    </g>
+    <!-- Concept 03 tucked silver-gray wings -->
+    <path d="M -16.8,1.2 C -18.4,7.8 -14.2,13.4 -8.4,14.6" stroke="#A1A1AA" stroke-width="3.0" stroke-linecap="round"/>
+    <path d="M 16.8,1.2 C 18.4,7.8 14.2,13.4 8.4,14.6" stroke="#A1A1AA" stroke-width="3.0" stroke-linecap="round"/>
+    <!-- Concept 01 snow-white round body -->
+    <path d="M -16.5,1 C -16.5,-9 -9.5,-15.2 0,-15.2 C 9.5,-15.2 16.5,-9 16.5,1 C 16.5,10 9.8,14.8 0,14.8 C -9.8,14.8 -16.5,10 -16.5,1 Z" fill="#FAFAFA"/>
+    <!-- Eyes & Beak 1 -->
+    <circle cx="-6.4" cy="-1.4" r="2.55" fill="#09090B"/>
+    <circle cx="6.4" cy="-1.4" r="2.55" fill="#09090B"/>
+    <path d="M -2.2,-0.5 Q 0,-1.1 2.2,-0.5 Q 1.7,1.4 0,2.1 Q -1.7,1.4 -2.2,-0.5 Z" fill="#09090B"/>
+  </g>
+</svg>
